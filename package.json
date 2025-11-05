@@ -1,0 +1,22 @@
+{
+  "name": "binary-pulse",
+  "version": "1.0.0",
+  "description": "Bot fullstack de opções binárias - SMA + RSI + Deriv API",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm start\"",
+    "build": "cd client && npm run build",
+    "bot": "python3 bot/strategy.py",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "keywords": ["binary-options", "trading-bot", "deriv-api", "sma", "rsi"],
+  "author": "keday49c",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
